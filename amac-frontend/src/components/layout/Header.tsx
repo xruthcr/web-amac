@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import logo from '../../assets/amac-logo.png'
 import { navLinks } from '../../data/home'
 import { DonationDialog } from '../ui/DonationDialog'
@@ -7,11 +7,24 @@ import './Header.css'
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [donationOpen, setDonationOpen] = useState(false)
+  const [hash, setHash] = useState(() => window.location.hash)
   const desktopDonateRef = useRef<HTMLButtonElement>(null)
   const menuToggleRef = useRef<HTMLButtonElement>(null)
   const lastDonateTriggerRef = useRef<HTMLElement | null>(null)
 
+  useEffect(() => {
+    const handleHashChange = () => setHash(window.location.hash)
+
+    window.addEventListener('hashchange', handleHashChange)
+    return () => window.removeEventListener('hashchange', handleHashChange)
+  }, [])
+
   const closeMenu = () => setMenuOpen(false)
+
+  const isCurrentLink = (href: string) => {
+    if (href === '#inicio') return hash === '' || hash === '#inicio'
+    return hash === href
+  }
 
   const closeDonation = useCallback(() => setDonationOpen(false), [])
 
@@ -54,7 +67,7 @@ export function Header() {
                     className="header__link"
                     href={link.href}
                     aria-current={
-                      link.href === '#inicio' ? 'page' : undefined
+                      isCurrentLink(link.href) ? 'page' : undefined
                     }
                     onClick={closeMenu}
                   >
