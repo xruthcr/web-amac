@@ -61,7 +61,7 @@ export const rescueStoriesHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURICom
 
 export const navLinks: NavLink[] = [
   { label: 'Inicio', href: '#inicio' },
-  { label: 'Nosotros', href: '#mision' },
+  { label: 'Nosotros', href: '#/nosotros' },
   { label: 'Boletín', href: '#boletin' },
   { label: 'Historias de rescates', href: '#historias' },
   { label: 'Voluntariado', href: '#voluntariado' },
