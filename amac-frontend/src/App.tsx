@@ -1,19 +1,22 @@
 import { useEffect, useState } from 'react'
 import { MainLayout } from './components/layout/MainLayout'
 import { Boletin } from './pages/boletin/Boletin'
+import { Historias } from './pages/historias/Historias'
 import { Home } from './pages/home/Home'
 import { Nosotros } from './pages/nosotros/Nosotros'
 
 const NOSOTROS_HASH = '#/nosotros'
 const BOLETIN_HASH = '#/boletin'
+const HISTORIAS_HASH = '#/historias'
 
-type Route = 'home' | 'nosotros' | 'boletin'
+type Route = 'home' | 'nosotros' | 'boletin' | 'historias'
 
 function getRoute(): Route {
   const hash = window.location.hash
 
   if (hash === NOSOTROS_HASH) return 'nosotros'
   if (hash === BOLETIN_HASH) return 'boletin'
+  if (hash === HISTORIAS_HASH) return 'historias'
   return 'home'
 }
 
@@ -56,6 +59,8 @@ function App() {
         <Nosotros />
       ) : route === 'boletin' ? (
         <Boletin />
+      ) : route === 'historias' ? (
+        <Historias />
       ) : (
         <Home />
       )}

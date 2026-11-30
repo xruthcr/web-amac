@@ -63,7 +63,7 @@ export const navLinks: NavLink[] = [
   { label: 'Inicio', href: '#inicio' },
   { label: 'Nosotros', href: '#/nosotros' },
   { label: 'Boletín', href: '#/boletin' },
-  { label: 'Historias de rescates', href: '#historias' },
+  { label: 'Historias de rescates', href: '#/historias' },
   { label: 'Voluntariado', href: '#voluntariado' },
   { label: 'Contacto', href: '#contacto' },
 ]

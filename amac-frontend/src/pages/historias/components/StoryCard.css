@@ -1,0 +1,126 @@
+.historias-story {
+  display: grid;
+  grid-template-columns: minmax(0, 607.2fr) minmax(0, 448.8fr);
+  gap: 48px;
+  padding-top: 40px;
+  border-top: 1px solid var(--historias-border);
+}
+
+.historias-story--reversed {
+  grid-template-columns: minmax(0, 448.8fr) minmax(0, 607.2fr);
+}
+
+.historias-story__media {
+  min-width: 0;
+}
+
+.historias-story__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.historias-story__eyebrow {
+  color: var(--color-orange);
+  font-family: var(--font-historias-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.historias-story__name {
+  margin-top: 24px;
+  color: var(--color-navy);
+  font-family: var(--font-historias-display);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 48px;
+}
+
+.historias-story__headline {
+  margin-top: 16px;
+  color: rgba(0, 0, 0, 0.45);
+  font-family: var(--font-historias-display);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.historias-story__description {
+  margin-top: 24px;
+  color: rgba(0, 0, 0, 0.6);
+  font-family: var(--font-historias-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.historias-story__duration {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-top: 28px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-navy);
+  font-family: var(--font-historias-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@media (max-width: 1000px) {
+  .historias-story,
+  .historias-story--reversed {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .historias-story__content {
+    padding-top: 0;
+  }
+
+  .historias-story--reversed .historias-story__media {
+    order: 2;
+  }
+
+  .historias-story--reversed .historias-story__content {
+    order: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .historias-story,
+  .historias-story--reversed {
+    gap: 24px;
+    padding-top: 32px;
+  }
+
+  .historias-story__name {
+    margin-top: 16px;
+    font-size: 40px;
+    line-height: 44px;
+  }
+
+  .historias-story__headline {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .historias-story__description {
+    margin-top: 16px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .historias-story__duration {
+    margin-top: 20px;
+  }
+}

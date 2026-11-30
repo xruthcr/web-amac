@@ -1,0 +1,104 @@
+.historias-hero {
+  overflow: hidden;
+  background: var(--color-orange);
+}
+
+.historias-hero__container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: var(--container-width);
+  min-height: 657px;
+  margin-inline: auto;
+}
+
+.historias-hero__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 112px 64px 112px 24px;
+}
+
+.historias-hero__eyebrow {
+  color: var(--color-black);
+  font-family: var(--font-historias-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.historias-hero__title {
+  margin-top: 24px;
+  color: var(--color-black);
+  font-family: var(--font-historias-display);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 68.4px;
+}
+
+.historias-hero__description {
+  max-width: 488px;
+  margin-top: 48px;
+  color: rgba(0, 0, 0, 0.65);
+  font-family: var(--font-historias-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 29.25px;
+}
+
+.historias-hero__media {
+  min-height: 560px;
+  background: #e5e5e5;
+}
+
+.historias-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 1000px) {
+  .historias-hero__container {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  .historias-hero__content {
+    padding: 80px 24px 48px;
+  }
+
+  .historias-hero__title {
+    font-size: 56px;
+    line-height: 56px;
+  }
+
+  .historias-hero__media {
+    min-height: 440px;
+  }
+}
+
+@media (max-width: 600px) {
+  .historias-hero__content {
+    padding: 56px 20px 40px;
+  }
+
+  .historias-hero__title {
+    margin-top: 20px;
+    font-size: 40px;
+    line-height: 42px;
+  }
+
+  .historias-hero__description {
+    margin-top: 24px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .historias-hero__media {
+    min-height: 320px;
+  }
+}
