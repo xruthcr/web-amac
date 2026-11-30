@@ -130,7 +130,27 @@ export function ChevronRightIcon({ className }: IconProps) {
       aria-hidden="true"
       focusable="false"
     >
-      <path d="m9 18 6-6-6-6" />
+      <path d="m9 18 6-6 6-6" />
+    </svg>
+  )
+}
+
+export function PawPrintIcon({ className }: IconProps) {
+  return (
+    <svg
+      className={className}
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <ellipse cx="6.2" cy="8.4" rx="1.8" ry="2.5" />
+      <ellipse cx="10.4" cy="5.7" rx="1.9" ry="2.6" />
+      <ellipse cx="15.1" cy="5.7" rx="1.9" ry="2.6" />
+      <ellipse cx="19" cy="8.6" rx="1.8" ry="2.5" />
+      <path d="M12.5 11.2c-2.6 0-4.2 1.9-5.3 3.6-1 1.5-2.3 2.4-2.3 4 0 1.8 1.4 3 3.2 3 1.1 0 1.8-.5 2.8-.5s1.7.5 2.8.5c1.8 0 3.2-1.2 3.2-3 0-1.6-1.3-2.5-2.3-4-1.1-1.7-2.7-3.6-5.1-3.6Z" />
     </svg>
   )
 }

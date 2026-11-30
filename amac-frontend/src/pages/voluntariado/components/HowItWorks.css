@@ -1,0 +1,120 @@
+.voluntariado-steps {
+  padding-block: 96px;
+  background: var(--color-white);
+}
+
+.voluntariado-steps__container {
+  width: 100%;
+  max-width: 896px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.voluntariado-steps__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-orange);
+  color: var(--color-black);
+  font-family: var(--font-voluntariado-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.voluntariado-steps__title {
+  margin-top: 8px;
+  color: var(--color-navy);
+  font-family: var(--font-voluntariado-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 40px;
+}
+
+.voluntariado-steps__list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.voluntariado-steps__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 32px;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.voluntariado-steps__number {
+  flex: 0 0 auto;
+  min-width: 56px;
+  color: var(--color-orange);
+  font-family: var(--font-voluntariado-display);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 48px;
+}
+
+.voluntariado-steps__body {
+  min-width: 0;
+}
+
+.voluntariado-steps__step-title {
+  color: var(--color-navy);
+  font-family: var(--font-voluntariado-display);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.voluntariado-steps__description {
+  margin-top: 8px;
+  color: rgba(0, 0, 0, 0.6);
+  font-family: var(--font-voluntariado-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+@media (max-width: 600px) {
+  .voluntariado-steps {
+    padding-block: 64px;
+  }
+
+  .voluntariado-steps__title {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .voluntariado-steps__list {
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .voluntariado-steps__item {
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .voluntariado-steps__number {
+    min-width: 40px;
+    font-size: 36px;
+    line-height: 40px;
+  }
+
+  .voluntariado-steps__step-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .voluntariado-steps__description {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}

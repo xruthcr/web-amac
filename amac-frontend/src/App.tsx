@@ -4,12 +4,14 @@ import { Boletin } from './pages/boletin/Boletin'
 import { Historias } from './pages/historias/Historias'
 import { Home } from './pages/home/Home'
 import { Nosotros } from './pages/nosotros/Nosotros'
+import { Voluntariado } from './pages/voluntariado/Voluntariado'
 
 const NOSOTROS_HASH = '#/nosotros'
 const BOLETIN_HASH = '#/boletin'
 const HISTORIAS_HASH = '#/historias'
+const VOLUNTARIADO_HASH = '#/voluntariado'
 
-type Route = 'home' | 'nosotros' | 'boletin' | 'historias'
+type Route = 'home' | 'nosotros' | 'boletin' | 'historias' | 'voluntariado'
 
 function getRoute(): Route {
   const hash = window.location.hash
@@ -17,6 +19,7 @@ function getRoute(): Route {
   if (hash === NOSOTROS_HASH) return 'nosotros'
   if (hash === BOLETIN_HASH) return 'boletin'
   if (hash === HISTORIAS_HASH) return 'historias'
+  if (hash === VOLUNTARIADO_HASH) return 'voluntariado'
   return 'home'
 }
 
@@ -61,6 +64,8 @@ function App() {
         <Boletin />
       ) : route === 'historias' ? (
         <Historias />
+      ) : route === 'voluntariado' ? (
+        <Voluntariado />
       ) : (
         <Home />
       )}
