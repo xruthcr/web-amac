@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { MainLayout } from './components/layout/MainLayout'
 import { Boletin } from './pages/boletin/Boletin'
+import { Contacto } from './pages/contacto/Contacto'
 import { Historias } from './pages/historias/Historias'
 import { Home } from './pages/home/Home'
 import { Nosotros } from './pages/nosotros/Nosotros'
@@ -10,8 +11,15 @@ const NOSOTROS_HASH = '#/nosotros'
 const BOLETIN_HASH = '#/boletin'
 const HISTORIAS_HASH = '#/historias'
 const VOLUNTARIADO_HASH = '#/voluntariado'
+const CONTACTO_HASH = '#/contacto'
 
-type Route = 'home' | 'nosotros' | 'boletin' | 'historias' | 'voluntariado'
+type Route =
+  | 'home'
+  | 'nosotros'
+  | 'boletin'
+  | 'historias'
+  | 'voluntariado'
+  | 'contacto'
 
 function getRoute(): Route {
   const hash = window.location.hash
@@ -20,6 +28,7 @@ function getRoute(): Route {
   if (hash === BOLETIN_HASH) return 'boletin'
   if (hash === HISTORIAS_HASH) return 'historias'
   if (hash === VOLUNTARIADO_HASH) return 'voluntariado'
+  if (hash === CONTACTO_HASH) return 'contacto'
   return 'home'
 }
 
@@ -66,6 +75,8 @@ function App() {
         <Historias />
       ) : route === 'voluntariado' ? (
         <Voluntariado />
+      ) : route === 'contacto' ? (
+        <Contacto />
       ) : (
         <Home />
       )}
