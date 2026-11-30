@@ -14,6 +14,8 @@ type ButtonProps = {
   type?: 'button' | 'submit' | 'reset'
   disabled?: boolean
   ariaLabel?: string
+  ariaExpanded?: boolean
+  ariaControls?: string
 }
 
 export function Button({
@@ -26,6 +28,8 @@ export function Button({
   type = 'button',
   disabled = false,
   ariaLabel,
+  ariaExpanded,
+  ariaControls,
 }: ButtonProps) {
   const classes = [
     'btn',
@@ -56,6 +60,8 @@ export function Button({
       onClick={onClick}
       disabled={disabled}
       aria-label={ariaLabel}
+      aria-expanded={ariaExpanded}
+      aria-controls={ariaControls}
     >
       {children}
     </button>

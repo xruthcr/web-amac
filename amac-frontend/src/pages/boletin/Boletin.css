@@ -1,0 +1,16 @@
+.boletin {
+  --font-boletin-body: 'DM Sans', var(--font-sans);
+  --font-boletin-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --boletin-border: #e5e5e5;
+
+  width: 100%;
+  background: var(--color-white);
+}
+
+.boletin .badge {
+  font-family: var(--font-boletin-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+}

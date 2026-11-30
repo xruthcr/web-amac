@@ -1,14 +1,20 @@
 import { useEffect, useState } from 'react'
 import { MainLayout } from './components/layout/MainLayout'
+import { Boletin } from './pages/boletin/Boletin'
 import { Home } from './pages/home/Home'
 import { Nosotros } from './pages/nosotros/Nosotros'
 
 const NOSOTROS_HASH = '#/nosotros'
+const BOLETIN_HASH = '#/boletin'
 
-type Route = 'home' | 'nosotros'
+type Route = 'home' | 'nosotros' | 'boletin'
 
 function getRoute(): Route {
-  return window.location.hash === NOSOTROS_HASH ? 'nosotros' : 'home'
+  const hash = window.location.hash
+
+  if (hash === NOSOTROS_HASH) return 'nosotros'
+  if (hash === BOLETIN_HASH) return 'boletin'
+  return 'home'
 }
 
 function scrollToHash(hash: string) {
@@ -45,7 +51,15 @@ function App() {
   }, [route])
 
   return (
-    <MainLayout>{route === 'nosotros' ? <Nosotros /> : <Home />}</MainLayout>
+    <MainLayout>
+      {route === 'nosotros' ? (
+        <Nosotros />
+      ) : route === 'boletin' ? (
+        <Boletin />
+      ) : (
+        <Home />
+      )}
+    </MainLayout>
   )
 }
 

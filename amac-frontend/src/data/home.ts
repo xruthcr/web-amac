@@ -62,7 +62,7 @@ export const rescueStoriesHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURICom
 export const navLinks: NavLink[] = [
   { label: 'Inicio', href: '#inicio' },
   { label: 'Nosotros', href: '#/nosotros' },
-  { label: 'Boletín', href: '#boletin' },
+  { label: 'Boletín', href: '#/boletin' },
   { label: 'Historias de rescates', href: '#historias' },
   { label: 'Voluntariado', href: '#voluntariado' },
   { label: 'Contacto', href: '#contacto' },
@@ -179,7 +179,7 @@ export const editorialContent = {
       description:
         'Alertas, prevención y bienestar explicados de forma clara para toda la comunidad.',
       linkLabel: 'Leer el boletín →',
-      href: newsletterHref,
+      href: '#/boletin',
       variant: 'light',
     },
     {
