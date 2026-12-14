@@ -158,6 +158,7 @@ export function DonationDialog({
               className="donation-dialog__action"
               href={donationContent.actionHref}
               variant="orange"
+              onClick={onClose}
             >
               {donationContent.actionLabel}
             </Button>

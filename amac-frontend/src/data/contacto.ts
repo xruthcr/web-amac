@@ -26,19 +26,19 @@ export const contactContent = {
       id: 'correo',
       icon: 'mail',
       label: 'Correo general',
-      value: 'contacto@amac.org.mx',
-      href: 'mailto:contacto@amac.org.mx',
+      value: 'amacgsv@gmail.com',
+      href: 'mailto:amacgsv@gmail.com',
     },
     {
-      id: 'whatsapp',
+      id: 'instagram',
       icon: 'message',
-      label: 'WhatsApp',
-      value: '+52 55 1234 5678',
+      label: 'Instagram',
+      value: 'amac_ac_guasave',
     },
     {
       id: 'redes',
       icon: 'social',
-      label: 'Redes sociales',
+      label: 'Facebook',
       value: '@Amac AC gsv',
     },
     {
@@ -46,12 +46,6 @@ export const contactContent = {
       icon: 'location',
       label: 'Ubicación',
       value: 'Guasave, Sinaloa, México',
-    },
-    {
-      id: 'horario',
-      icon: 'schedule',
-      label: 'Horario de atención',
-      value: 'Lun – Vie · 9:00 – 17:00',
     },
   ] satisfies ContactDetail[],
 }

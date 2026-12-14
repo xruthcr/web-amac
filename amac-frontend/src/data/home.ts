@@ -31,33 +31,23 @@ export type EditorialCard = {
   imageAlt?: string
 }
 
-const CONTACT_EMAIL = 'mappygc@hotmail.com'
+const CONTACT_EMAIL = 'amacgsv@gmail.com'
 
 export const contactEmail = CONTACT_EMAIL
 
-export const donationHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Quiero donar a AMAC',
-)}`
+export const donationHref = '#/contacto'
 
-export const paypalRequestHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Solicitar enlace de PayPal',
-)}`
+export const paypalRequestHref = '#/contacto'
 
-export const volunteerHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Quiero ser voluntario en AMAC',
-)}`
+export const volunteerHref = '#/voluntariado'
 
-export const contactHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Información sobre AMAC',
-)}`
+export const contactHref = '#/contacto'
 
-export const newsletterHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  'Quiero recibir el boletín de AMAC',
-)}`
+export const newsletterHref = '#/contacto'
 
-export const rescueStoriesHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+/*export const rescueStoriesHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
   'Quiero conocer las historias de rescates de AMAC',
-)}`
+)}`*/
 
 export const navLinks: NavLink[] = [
   { label: 'Inicio', href: '#inicio' },
@@ -76,7 +66,7 @@ export const heroContent = {
     'Rescatamos, rehabilitamos y encontramos familias responsables para animales de la calle en situación de abandono.',
   primaryAction: {
     label: 'Conoce nuestra misión',
-    href: '#mision',
+    href: '#/nosotros',
   },
   secondaryAction: {
     label: 'Sé voluntario',
@@ -93,7 +83,7 @@ export const missionContent = {
   ],
   link: {
     label: 'Conoce más →',
-    href: '#valores',
+    href: '#/nosotros',
   },
 }
 
@@ -128,10 +118,10 @@ export const valuesContent = {
 
 export const adoptionContent = {
   eyebrow: 'Adopción',
-  title: 'Encuentra a tu compañero',
+  title: 'Hay huellitas esperando llegar a tu hogar',
   imageAlt: 'Perro border collie sonriente',
   caption:
-    'Todos estos animales están disponibles para adopción responsable.',
+    'Contactanos para conocer a nuestros animalitos en adopción.',
   requirementsTitle: 'Requisitos para adoptar',
   requirements: [
     {
@@ -187,7 +177,7 @@ export const editorialContent = {
       eyebrow: 'Historias de rescates',
       title: 'Del rescate a una nueva vida',
       linkLabel: 'Conocer sus historias →',
-      href: rescueStoriesHref,
+      href: '#/historias',
       variant: 'image',
       imageAlt: 'Perro rescatado descansando en un hogar temporal',
     },
@@ -213,19 +203,20 @@ export const donationContent = {
   description:
     'Cada aportación ayuda a cubrir alimento, consultas, medicamentos, vacunas y esterilizaciones.',
   methodEyebrow: 'Donar con',
-  methodTitle: 'PayPal',
+  methodTitle: 'Transferencia o depósito bancario',
   methodDescription:
-    'Solicita nuestro enlace oficial y realiza una aportación única o recurrente de forma segura desde PayPal.',
-  actionLabel: 'Solicitar enlace de PayPal',
-  actionHref: paypalRequestHref,
+    'Puedes realizar una aportación única o recurrente a nuestra cuenta bancaria.',
+  actionLabel: 'XXXX-XXXX-XXXX-XXXX',
+  actionHref: null,
   notice:
-    'Por seguridad, verifica que el enlace haya sido compartido por los canales oficiales de AMAC antes de realizar tu aportación.',
+    'Por seguridad, verifica que el numero de cuenta haya sido compartido por los canales oficiales de AMAC antes de realizar tu aportación.',
 }
 
 export const contactContent = {
   eyebrow: 'Contacto',
   title: '¿Tienes alguna pregunta?',
-  description: 'Escríbenos a',
+  description:
+    'Visita nuestra página de contacto para ver los medios oficiales de AMAC.',
   actionLabel: 'Ver información de contacto',
 }
 

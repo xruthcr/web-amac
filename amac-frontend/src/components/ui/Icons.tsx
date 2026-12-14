@@ -130,7 +130,7 @@ export function ChevronRightIcon({ className }: IconProps) {
       aria-hidden="true"
       focusable="false"
     >
-      <path d="m9 18 6-6 6-6" />
+      <path d="m9 18 6-6-6-6" />
     </svg>
   )
 }

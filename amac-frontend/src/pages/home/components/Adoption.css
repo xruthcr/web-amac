@@ -54,9 +54,13 @@
   transform: translateY(-50%);
 }
 
+.adoption__arrow:hover {
+  background: rgba(255, 255, 255, 0.95);
+}
+
 .adoption__arrow:disabled {
   cursor: default;
-  opacity: 1;
+  opacity: 0.45;
 }
 
 .adoption__arrow--previous {

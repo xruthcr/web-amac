@@ -1,9 +1,5 @@
 import { Button } from '../../../components/ui/Button'
-import {
-  contactContent,
-  contactHref,
-  contactEmail,
-} from '../../../data/home'
+import { contactContent, contactHref } from '../../../data/home'
 import './Contact.css'
 
 export function Contact() {
@@ -20,10 +16,7 @@ export function Contact() {
             <h2 className="contact__title" id="contact-title">
               {contactContent.title}
             </h2>
-            <p className="contact__description">
-              {contactContent.description}{' '}
-              <a href={contactHref}>{contactEmail}</a>
-            </p>
+            <p className="contact__description">{contactContent.description}</p>
           </div>
 
           <Button
