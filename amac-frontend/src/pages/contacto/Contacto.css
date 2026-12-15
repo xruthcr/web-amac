@@ -1,0 +1,7 @@
+.contacto {
+  --font-contacto-body: 'DM Sans', var(--font-sans);
+  --font-contacto-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  width: 100%;
+  background: var(--color-white);
+}

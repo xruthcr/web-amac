@@ -1,0 +1,73 @@
+.nosotros-impact {
+  padding: 80px 0;
+  background: var(--color-white);
+}
+
+.nosotros-impact__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+}
+
+.nosotros-impact__stat {
+  padding: 0 24px;
+  text-align: center;
+  border-left: 1px solid var(--color-border);
+}
+
+.nosotros-impact__stat:first-child {
+  border-left: 0;
+}
+
+.nosotros-impact__value {
+  margin: 0;
+  color: var(--color-navy);
+  font-family: var(--font-nosotros-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 40px;
+}
+
+.nosotros-impact__label {
+  margin: 8px 0 0;
+  color: rgba(0, 0, 0, 0.5);
+  font-family: var(--font-nosotros-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+@media (max-width: 900px) {
+  .nosotros-impact {
+    padding: 64px 0;
+  }
+
+  .nosotros-impact__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 32px;
+  }
+
+  .nosotros-impact__stat:nth-child(3) {
+    border-left: 0;
+  }
+
+  .nosotros-impact__stat:nth-child(n + 3) {
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 600px) {
+  .nosotros-impact {
+    padding: 48px 0;
+  }
+
+  .nosotros-impact__stat {
+    padding-inline: 12px;
+  }
+
+  .nosotros-impact__value {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}

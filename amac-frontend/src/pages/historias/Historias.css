@@ -1,0 +1,8 @@
+.historias {
+  --font-historias-body: 'DM Sans', var(--font-sans);
+  --font-historias-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --historias-border: #e5e5e5;
+
+  width: 100%;
+  background: var(--color-white);
+}

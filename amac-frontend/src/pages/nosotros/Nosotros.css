@@ -1,0 +1,15 @@
+.nosotros {
+  --font-nosotros-body: 'DM Sans', var(--font-sans);
+  --font-nosotros-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  width: 100%;
+  background: var(--color-white);
+}
+
+.nosotros .badge {
+  font-family: var(--font-nosotros-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 1.2px;
+}

@@ -1,0 +1,66 @@
+.nosotros-hero {
+  padding: 96px 24px;
+  background: var(--color-navy);
+}
+
+.nosotros-hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 896px;
+  margin-inline: auto;
+}
+
+.nosotros-hero__title {
+  margin: 24px 0 0;
+  color: var(--color-white);
+  font-family: var(--font-nosotros-display);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 90px;
+}
+
+.nosotros-hero__description {
+  max-width: 672px;
+  margin: 24px 0 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-family: var(--font-nosotros-body);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32.5px;
+}
+
+@media (max-width: 900px) {
+  .nosotros-hero {
+    padding: 64px 24px;
+  }
+
+  .nosotros-hero__title {
+    font-size: 48px;
+    line-height: 60px;
+  }
+
+  .nosotros-hero__description {
+    font-size: 18px;
+    line-height: 29px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nosotros-hero {
+    padding: 48px 20px;
+  }
+
+  .nosotros-hero__title {
+    margin-top: 20px;
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .nosotros-hero__description {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
